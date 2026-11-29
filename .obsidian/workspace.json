@@ -218,8 +218,8 @@
   },
   "active": "0a54a322889a9737",
   "lastOpenFiles": [
-    "Notas permanentes/Docker/5. Docker Security/dockerignore.md",
     "Notas permanentes/Docker/5. Docker Security/Gestion de secretos en Docker.md",
+    "Notas permanentes/Docker/5. Docker Security/dockerignore.md",
     "Notas permanentes/Docker/3. Multiples contenedores/docker run vs docker compose.md",
     "Notas permanentes/Docker/5. Docker Security/Buenas practicas de seguridad en Docker.md",
     "Notas permanentes/Docker/5. Docker Security/Imagenes docker rootless.md",
