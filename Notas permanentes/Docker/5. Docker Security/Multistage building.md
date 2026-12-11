@@ -132,7 +132,7 @@ CMD ["/bin/hello"]
 
 
 ### Notas Relacionadas
-[[Sobre los lenguajes de programacion]]
+[[Lenguajes de programación]]
 [[Reconstruccion periodica de imagenes]]
 [[Imagenes base confiables]]
 [[Uso de trivy en docker]]
